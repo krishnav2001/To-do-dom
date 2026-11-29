@@ -2,18 +2,27 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>To-do-app</title>
         <link rel="stylesheet" href="style.css" />
     </head>
-    <body>
-        <div class="container">
-            <div class="todo-app">
-                <h2>To-Do List <img src="images/icon.png" alt="icon" /></h2>
-                <div class="row">
-                  <input type="text" id="input-box" class="input-box" placeholder="Add your task">
-                  <button onclick="addTask()">Add</button>
+    <body class="h-screen w-screen">
+        <div class="main-container flex flex-col justify-start items-center bg-gray-100 w-full h-full">
+            <h2 id="heading" class="mt-2 text-4xl text-red-800 font-bold">To-Dos</h2>
+            <div class="todo-app mt-5 w-[60%]">
+                <div class="search-box border-2 flex justify-start gap-2 px-2">
+                   <button class="select-all text-gray-600" type="button" id="select-all-btn">&#8964;</button>
+                    <input
+                        type="text"
+                        id="input-box"
+                        class="input-box text-2xl flex-1 focus:outline-none"
+                        placeholder="What needs to be done?"
+                    />
                 </div>
-                <ul id="list-container"></ul>
+                <ul id="list-container" class="divide-y divide-gray-100"></ul>
+                <div class="bottom-box hidden items-center justify-between px-3 py-2 text-xs text-gray-500 border-t border-gray-200 bg-gray-50">
+
+                </div>
             </div>
         </div>
         <script src="script.js"></script>

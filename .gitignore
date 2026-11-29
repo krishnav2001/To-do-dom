@@ -1,22 +1,35 @@
-# OS files
-.DS_Store
-Thumbs.db
+---
 
-# Editor files
-.vscode/
-.idea/
+### `.gitignore`
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Node.js dependencies (if added later)
+```gitignore
+# Dependencies
 node_modules/
 
-# Build / coverage files
+# Build output
 dist/
-build/
-coverage/
+dist-ssr/
+
+# Logs and local caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
