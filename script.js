@@ -46,7 +46,7 @@ function toggleTodo(id) {
 function deleteTodo(id) {
   todos = todos.filter((todo) => todo.id != id);
   saveData();
-  renderData();
+  render();
 };
 
 function startEditing(li, todo) {
